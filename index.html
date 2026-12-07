@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manoj C M | Autobiography</title>
+<meta name="claude:search" content="A single-page personal autobiography website for an engineering student. It has a hero intro, about me, education, a life timeline, skills, projects, interests, goals and a contact section. Clean card layout with a teal accent, light and dark themes, and smooth scrolling navigation. Similar to a portfolio or personal profile page.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><b>MCM</b><a href="#about">About</a><a href="#education">Education</a><a href="#timeline">Timeline</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#goals">Goals</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+<div>
+<small>My Autobiography</small>
+<h1>Hi, I'm Manoj C M</h1>
+<p>An engineering student who loves turning curiosity into code. This page tells my story: where I come from, what I'm learning and where I'm headed.</p>
+<a class="btn" href="#about">Read my story</a><a class="btn o" href="#contact">Get in touch</a>
+</div>
+<div class="avatar" aria-label="Initials MC">MC</div>
+</header>
+<section id="about">
+<h2>About Me</h2><p class="sub">The short version of my story</p>
+<div class="card">
+<p style="color:var(--ink)">I am Manoj C M, an engineering student. I enjoy solving problems, learning how intelligent systems work and building small projects that apply what I study in class.</p>
+<span class="edit">Sample text: edit with your hometown, college, family and background details</span>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2><p class="sub">Where I learn</p>
+<div class="grid">
+<div class="card"><h3>B.E. Engineering</h3><p>Add your college, branch and semester here.</p><span class="edit">Placeholder</span></div>
+<div class="card"><h3>Pre-University</h3><p>Add your PU college, stream and year here.</p><span class="edit">Placeholder</span></div>
+<div class="card"><h3>Schooling</h3><p>Add your school name and board here.</p><span class="edit">Placeholder</span></div>
+</div>
+</section>
+<section id="timeline">
+<h2>Life Timeline</h2><p class="sub">Milestones so far (replace with your real years)</p>
+<div class="card"><ol class="tl">
+<li><b>Early years</b><span>Born and raised; first curiosity about computers and how things work.</span></li>
+<li><b>School days</b><span>Built a foundation in maths and science; first exposure to programming.</span></li>
+<li><b>Pre-University</b><span>Chose a technical path and prepared for engineering entrance.</span></li>
+<li><b>Engineering begins</b><span>Joined engineering at college.</span></li>
+<li><b>Today</b><span>Learning programming and core engineering subjects.</span></li>
+</ol></div>
+</section>
+
+<section id="skills">
+<h2>Skills &amp; Interests</h2><p class="sub">What I'm good at and enjoy</p>
+<div class="card">
+<h3>Technical</h3>
+<span class="tag">Python</span><span class="tag">C Programming</span><span class="tag">HTML &amp; CSS</span><span class="tag">JavaScript</span><span class="tag">Data Structures</span>
+<h3 style="margin-top:16px">Personal</h3>
+<span class="tag">Problem solving</span><span class="tag">Teamwork</span><span class="tag">Quick learner</span><span class="tag">Communication</span>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2><p class="sub">Things I have built or am building</p>
+<div class="grid">
+<div class="card"><h3>Autobiography Website</h3><p>This responsive single-page site built with HTML, CSS and JavaScript.</p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+<div class="card"><h3>Mini Project</h3><p>Describe a project or lab experiment you have worked on.</p><span class="edit">Placeholder</span></div>
+<div class="card"><h3>Your next idea</h3><p>Add another project, lab experiment or hackathon entry.</p><span class="edit">Placeholder</span></div>
+</div>
+</section>
+
+<section id="goals">
+<h2>Goals &amp; Vision</h2><p class="sub">Where I am headed</p>
+<div class="grid">
+<div class="card"><h3>Short term</h3><p>Score well, master core programming and complete meaningful projects.</p></div>
+<div class="card"><h3>Mid term</h3><p>Gain internship experience in my field.</p></div>
+<div class="card"><h3>Long term</h3><p>Become an engineer who builds technology that helps people.</p></div>
+</div>
+</section>
+<section id="contact">
+<h2>Contact</h2><p class="sub">Say hello</p>
+<div class="card">
+<form id="f">
+<input id="n" placeholder="Your name" required>
+<input id="e" type="email" placeholder="Your email" required>
+<textarea id="m" rows="4" placeholder="Your message" required></textarea>
+<button class="btn" type="submit">Send message</button>
+<div id="msg" role="status"></div>
+</form>
+<span class="edit">Demo form: it validates input but does not send anywhere</span>
+</div>
+</section>
+<footer>&copy; 2026 Manoj C M · Built with HTML, CSS &amp; JavaScript</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
