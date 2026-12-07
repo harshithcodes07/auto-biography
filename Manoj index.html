@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manoj C M | Autobiography</title>
+<meta name="claude:search" content="A single-page personal autobiography website for an engineering student. It has a hero intro, about me, education, a life timeline, skills, projects, interests, goals and a contact section. Clean card layout with a teal accent, light and dark themes, and smooth scrolling navigation. Similar to a portfolio or personal profile page.">
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#14213d;--mut:#5b6577;--acc:#0f766e;--acc2:#e0f2f1;--line:#e3e7ee}
+@media (prefers-color-scheme:dark){:root{--bg:#0e1420;--card:#161e2e;--ink:#eaf0fa;--mut:#9aa7bd;--acc:#2dd4bf;--acc2:#12302f;--line:#26324a}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--acc)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:10px 16px;overflow-x:auto;white-space:nowrap}
+nav b{margin-right:auto;color:var(--acc);padding:6px 8px}
+nav a{text-decoration:none;color:var(--mut);padding:6px 12px;border-radius:99px;font-size:14px}
+nav a:hover{background:var(--acc2);color:var(--acc)}
+</style>
+<nav><b>MCM</b><a href="#about">About</a><a href="#education">Education</a><a href="#timeline">Timeline</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#goals">Goals</a><a href="#contact">Contact</a></nav>
+
+<style>
+.hero{max-width:960px;margin:0 auto;padding:56px 20px 40px;display:grid;grid-template-columns:1fr 220px;gap:32px;align-items:center}
+.hero small{color:var(--acc);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.hero h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:8px 0 12px}
+.hero p{color:var(--mut);max-width:52ch;margin:0 0 20px}
+.btn{display:inline-block;background:var(--acc);color:var(--bg);padding:10px 20px;border-radius:10px;text-decoration:none;font-weight:600;margin-right:8px}
+.btn.o{background:none;color:var(--acc);border:1.5px solid var(--acc)}
+.avatar{width:200px;height:200px;border-radius:50%;background:linear-gradient(135deg,var(--acc),#1d4ed8);display:grid;place-items:center;font-size:72px;font-weight:700;color:#fff;justify-self:center}
+@media(max-width:700px){.hero{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.avatar{order:-1;width:140px;height:140px;font-size:50px}}
+</style>
+<header class="hero">
+<div>
+<small>My Autobiography</small>
+<h1>Hi, I'm Manoj C M</h1>
+<p>An engineering student who loves turning curiosity into code. This page tells my story: where I come from, what I'm learning and where I'm headed.</p>
+<a class="btn" href="#about">Read my story</a><a class="btn o" href="#contact">Get in touch</a>
+</div>
+<div class="avatar" aria-label="Initials MC">MC</div>
+</header>
+
+<style>
+section{max-width:960px;margin:0 auto;padding:36px 20px}
+h2{font-size:28px;margin:0 0 6px}
+h2+p.sub{color:var(--mut);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card h3{margin:0 0 6px;font-size:18px}.card p{margin:0;color:var(--mut)}
+.tag{display:inline-block;background:var(--acc2);color:var(--acc);border-radius:99px;padding:3px 12px;font-size:13px;margin:4px 6px 0 0;font-weight:500}
+.edit{font-size:12px;color:var(--mut);border:1px dashed var(--line);border-radius:6px;padding:2px 8px;display:inline-block;margin-top:10px}
+</style>
+<section id="about">
+<h2>About Me</h2><p class="sub">The short version of my story</p>
+<div class="card">
+<p style="color:var(--ink)">I am Manoj C M, an engineering student. I enjoy solving problems, learning how intelligent systems work and building small projects that apply what I study in class.</p>
+<span class="edit">Sample text: edit with your hometown, college, family and background details</span>
+</div>
+</section>
+
+<section id="education">
+<h2>Education</h2><p class="sub">Where I learn</p>
+<div class="grid">
+<div class="card"><h3>B.E. Engineering</h3><p>Add your college, branch and semester here.</p><span class="edit">Placeholder</span></div>
+<div class="card"><h3>Pre-University</h3><p>Add your PU college, stream and year here.</p><span class="edit">Placeholder</span></div>
+<div class="card"><h3>Schooling</h3><p>Add your school name and board here.</p><span class="edit">Placeholder</span></div>
+</div>
+</section>
+
+<style>
+.tl{position:relative;margin:0;padding:0 0 0 28px;list-style:none;border-left:3px solid var(--acc2)}
+.tl li{position:relative;margin-bottom:18px}
+.tl li::before{content:"";position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--acc);border:3px solid var(--bg)}
+.tl b{display:block}.tl span{color:var(--mut)}
+</style>
+<section id="timeline">
+<h2>Life Timeline</h2><p class="sub">Milestones so far (replace with your real years)</p>
+<div class="card"><ol class="tl">
+<li><b>Early years</b><span>Born and raised; first curiosity about computers and how things work.</span></li>
+<li><b>School days</b><span>Built a foundation in maths and science; first exposure to programming.</span></li>
+<li><b>Pre-University</b><span>Chose a technical path and prepared for engineering entrance.</span></li>
+<li><b>Engineering begins</b><span>Joined engineering at college.</span></li>
+<li><b>Today</b><span>Learning programming and core engineering subjects.</span></li>
+</ol></div>
+</section>
+
+<section id="skills">
+<h2>Skills &amp; Interests</h2><p class="sub">What I'm good at and enjoy</p>
+<div class="card">
+<h3>Technical</h3>
+<span class="tag">Python</span><span class="tag">C Programming</span><span class="tag">HTML &amp; CSS</span><span class="tag">JavaScript</span><span class="tag">Data Structures</span>
+<h3 style="margin-top:16px">Personal</h3>
+<span class="tag">Problem solving</span><span class="tag">Teamwork</span><span class="tag">Quick learner</span><span class="tag">Communication</span>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2><p class="sub">Things I have built or am building</p>
+<div class="grid">
+<div class="card"><h3>Autobiography Website</h3><p>This responsive single-page site built with HTML, CSS and JavaScript.</p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
+<div class="card"><h3>Mini Project</h3><p>Describe a project or lab experiment you have worked on.</p><span class="edit">Placeholder</span></div>
+<div class="card"><h3>Your next idea</h3><p>Add another project, lab experiment or hackathon entry.</p><span class="edit">Placeholder</span></div>
+</div>
+</section>
+
+<section id="goals">
+<h2>Goals &amp; Vision</h2><p class="sub">Where I am headed</p>
+<div class="grid">
+<div class="card"><h3>Short term</h3><p>Score well, master core programming and complete meaningful projects.</p></div>
+<div class="card"><h3>Mid term</h3><p>Gain internship experience in my field.</p></div>
+<div class="card"><h3>Long term</h3><p>Become an engineer who builds technology that helps people.</p></div>
+</div>
+</section>
+
+<style>
+form{display:grid;gap:12px}
+input,textarea{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+button{font:inherit;cursor:pointer;border:0}
+#msg{color:var(--acc);font-weight:600;min-height:1.4em}
+footer{text-align:center;color:var(--mut);padding:28px 20px 40px;font-size:14px}
+</style>
+<section id="contact">
+<h2>Contact</h2><p class="sub">Say hello</p>
+<div class="card">
+<form id="f">
+<input id="n" placeholder="Your name" required>
+<input id="e" type="email" placeholder="Your email" required>
+<textarea id="m" rows="4" placeholder="Your message" required></textarea>
+<button class="btn" type="submit">Send message</button>
+<div id="msg" role="status"></div>
+</form>
+<span class="edit">Demo form: it validates input but does not send anywhere</span>
+</div>
+</section>
+<footer>&copy; 2026 Manoj C M · Built with HTML, CSS &amp; JavaScript</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  var n=document.getElementById('n').value.trim();
+  document.getElementById('msg').textContent='Thanks '+n+'! (Demo only: message not sent.)';
+  this.reset();
+});
+</script>
+</body>
+</html>
